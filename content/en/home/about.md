@@ -1,6 +1,6 @@
 ---
 title: "About Me"
-image: "rishal.jpg"
+image: "rishal_1.jpg"
 permalink: /aboutme/
 weight: 1
 ---
